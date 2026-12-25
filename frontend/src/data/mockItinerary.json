@@ -1,0 +1,1387 @@
+{
+  "meta": {
+    "schemaVersion": "1.0",
+    "currency": "INR",
+    "defaultRadiusKm": 35,
+    "expandedRadiusKm": 50,
+    "circuityFactor": 1.3,
+    "urbanSpeedKmph": 25.0
+  },
+  "cities": [
+    {
+      "cityId": "chennai",
+      "name": "Chennai",
+      "state": "Tamil Nadu",
+      "lat": 13.052,
+      "lng": 80.25
+    },
+    {
+      "cityId": "bengaluru",
+      "name": "Bengaluru",
+      "state": "Karnataka",
+      "lat": 12.9716,
+      "lng": 77.5946
+    },
+    {
+      "cityId": "kochi",
+      "name": "Kochi",
+      "state": "Kerala",
+      "lat": 9.9658,
+      "lng": 76.2421
+    },
+    {
+      "cityId": "jaipur",
+      "name": "Jaipur",
+      "state": "Rajasthan",
+      "lat": 26.9239,
+      "lng": 75.8267
+    },
+    {
+      "cityId": "delhi",
+      "name": "New Delhi",
+      "state": "Delhi",
+      "lat": 28.6139,
+      "lng": 77.209
+    }
+  ],
+  "samplePrompts": [
+    {
+      "label": "Heritage & Temples",
+      "text": "ancient temples, stone architecture, and historic monuments"
+    },
+    {
+      "label": "Coastal & Scenic",
+      "text": "quiet coastal sunset walk, waterfront promenade, and scenic views"
+    },
+    {
+      "label": "Museums & Culture",
+      "text": "art galleries, historical museums, and local cultural heritage"
+    },
+    {
+      "label": "Parks & Family",
+      "text": "botanical gardens, shaded green parks, and relaxed family sightseeing"
+    }
+  ],
+  "itinerariesByCity": {
+    "chennai": {
+      "tripId": "mock-chennai-01",
+      "cityId": "chennai",
+      "cityName": "Chennai",
+      "state": "Tamil Nadu",
+      "baseLocation": {
+        "label": "Chennai, Tamil Nadu",
+        "lat": 13.052,
+        "lng": 80.25,
+        "isCustomPin": false
+      },
+      "request": {
+        "prompt": "ancient temples, colonial heritage museum, and quiet coastal sunset",
+        "startDate": "2026-12-16",
+        "tripDays": 2,
+        "dailyTimeCapHours": 9.0,
+        "totalTripBudgetInr": 1000,
+        "searchRadiusKm": 35
+      },
+      "summary": {
+        "totalDays": 2,
+        "totalStops": 9,
+        "totalDistanceKm": 13.8,
+        "totalEntryFeeInr": 170,
+        "totalTripBudgetInr": 1000,
+        "inferenceTimeMs": 34.2
+      },
+      "transparencyAlerts": [
+        {
+          "id": "alert-chn-1",
+          "type": "closure_shift",
+          "severity": "info",
+          "message": "Government Museum Chennai is closed on Fridays; museum zone was kept on Day 2 (Thursday) with zero closure conflicts."
+        },
+        {
+          "id": "alert-chn-2",
+          "type": "noise_filter",
+          "severity": "info",
+          "message": "Filtered 3 non-destination map landmarks (gates/arches) to keep only full visitor attractions."
+        }
+      ],
+      "days": [
+        {
+          "dayNumber": 1,
+          "date": "2026-12-16",
+          "weekday": "Wednesday",
+          "color": "#4F46E5",
+          "zoneLabel": "Mylapore & Coastal Heritage",
+          "stats": {
+            "stopCount": 5,
+            "totalDistanceKm": 4.8,
+            "visitHours": 6.5,
+            "travelMinutes": 15,
+            "totalTimeHours": 6.8,
+            "dailyTimeCapHours": 9.0,
+            "dayEntryFeeInr": 50
+          },
+          "stops": [
+            {
+              "id": "chn-1",
+              "name": "Kapaleeshwarar Temple",
+              "category": "Temple",
+              "lat": 13.0338,
+              "lng": 80.2699,
+              "visitHours": 1.5,
+              "entryFeeInr": 0,
+              "closedDay": null,
+              "summary": "7th-century Dravidian temple with a towering colorful gopuram in Mylapore.",
+              "stopOrder": 1,
+              "nextLeg": {
+                "distanceKm": 1.1,
+                "travelMinutes": 3
+              }
+            },
+            {
+              "id": "chn-2",
+              "name": "San Thome Basilica",
+              "category": "Heritage",
+              "lat": 13.0335,
+              "lng": 80.2778,
+              "visitHours": 1.0,
+              "entryFeeInr": 0,
+              "closedDay": null,
+              "summary": "Neo-Gothic white cathedral overlooking the Bay of Bengal.",
+              "stopOrder": 2,
+              "nextLeg": {
+                "distanceKm": 2.4,
+                "travelMinutes": 6
+              }
+            },
+            {
+              "id": "chn-3",
+              "name": "Vivekananda House",
+              "category": "Museum",
+              "lat": 13.0496,
+              "lng": 80.2802,
+              "visitHours": 1.5,
+              "entryFeeInr": 50,
+              "closedDay": "Monday",
+              "summary": "Historic Ice House museum featuring cultural exhibits and heritage galleries.",
+              "stopOrder": 3,
+              "nextLeg": {
+                "distanceKm": 0.3,
+                "travelMinutes": 3
+              }
+            },
+            {
+              "id": "chn-4",
+              "name": "Marina Beach Promenade",
+              "category": "Waterfront",
+              "lat": 13.05,
+              "lng": 80.2824,
+              "visitHours": 1.5,
+              "entryFeeInr": 0,
+              "closedDay": null,
+              "summary": "Wide urban shoreline ideal for a breezy evening walk along the coast.",
+              "stopOrder": 4,
+              "nextLeg": {
+                "distanceKm": 1.0,
+                "travelMinutes": 3
+              }
+            },
+            {
+              "id": "chn-5",
+              "name": "Parthasarathy Temple",
+              "category": "Temple",
+              "lat": 13.0538,
+              "lng": 80.2768,
+              "visitHours": 1.0,
+              "entryFeeInr": 0,
+              "closedDay": null,
+              "summary": "8th-century Pallava-era Vaishnavite temple in Triplicane.",
+              "stopOrder": 5,
+              "nextLeg": null
+            }
+          ]
+        },
+        {
+          "dayNumber": 2,
+          "date": "2026-12-17",
+          "weekday": "Thursday",
+          "color": "#0D9488",
+          "zoneLabel": "Central Museums & Fort",
+          "stats": {
+            "stopCount": 4,
+            "totalDistanceKm": 9.0,
+            "visitHours": 6.5,
+            "travelMinutes": 21,
+            "totalTimeHours": 6.8,
+            "dailyTimeCapHours": 9.0,
+            "dayEntryFeeInr": 120
+          },
+          "stops": [
+            {
+              "id": "chn-6",
+              "name": "Fort St. George Museum",
+              "category": "Fort",
+              "lat": 13.0797,
+              "lng": 80.287,
+              "visitHours": 2.0,
+              "entryFeeInr": 25,
+              "closedDay": "Friday",
+              "summary": "1644 colonial coastal fortress housing historic galleries and St. Mary's Church.",
+              "stopOrder": 1,
+              "nextLeg": {
+                "distanceKm": 4.5,
+                "travelMinutes": 11
+              }
+            },
+            {
+              "id": "chn-7",
+              "name": "Government Museum Chennai",
+              "category": "Museum",
+              "lat": 13.0695,
+              "lng": 80.2567,
+              "visitHours": 2.0,
+              "entryFeeInr": 50,
+              "closedDay": "Friday",
+              "summary": "Second-oldest museum in India, famed for Chola bronzes and Amaravati sculptures.",
+              "stopOrder": 2,
+              "nextLeg": {
+                "distanceKm": 3.1,
+                "travelMinutes": 7
+              }
+            },
+            {
+              "id": "chn-8",
+              "name": "Valluvar Kottam",
+              "category": "Monument",
+              "lat": 13.0542,
+              "lng": 80.2417,
+              "visitHours": 1.0,
+              "entryFeeInr": 20,
+              "closedDay": null,
+              "summary": "Stone chariot monument dedicated to classical Tamil poet Thiruvalluvar.",
+              "stopOrder": 3,
+              "nextLeg": {
+                "distanceKm": 1.4,
+                "travelMinutes": 3
+              }
+            },
+            {
+              "id": "chn-9",
+              "name": "Semmozhi Poonga",
+              "category": "Park",
+              "lat": 13.0517,
+              "lng": 80.2512,
+              "visitHours": 1.5,
+              "entryFeeInr": 25,
+              "closedDay": "Tuesday",
+              "summary": "Landscaped urban botanical garden with themed walkways and native flora.",
+              "stopOrder": 4,
+              "nextLeg": null
+            }
+          ]
+        }
+      ],
+      "nearbyCandidates": [
+        {
+          "id": "chn-n1",
+          "name": "Ashtalakshmi Temple",
+          "category": "Temple",
+          "lat": 12.9927,
+          "lng": 80.2719,
+          "visitHours": 1.0,
+          "entryFeeInr": 0,
+          "closedDay": null,
+          "summary": "Oceanfront temple near Elliot's Beach dedicated to eight forms of Lakshmi."
+        },
+        {
+          "id": "chn-n2",
+          "name": "Elliot's Beach (Besant Nagar)",
+          "category": "Waterfront",
+          "lat": 12.999,
+          "lng": 80.2725,
+          "visitHours": 1.5,
+          "entryFeeInr": 0,
+          "closedDay": null,
+          "summary": "Quieter southern beach promenade popular at dusk."
+        },
+        {
+          "id": "chn-n3",
+          "name": "Guindy National Park",
+          "category": "Park",
+          "lat": 13.0067,
+          "lng": 80.2206,
+          "visitHours": 2.0,
+          "entryFeeInr": 50,
+          "closedDay": "Tuesday",
+          "summary": "Protected urban forest reserve home to blackbuck and spotted deer."
+        },
+        {
+          "id": "chn-n4",
+          "name": "Birla Planetarium",
+          "category": "Museum",
+          "lat": 13.0124,
+          "lng": 80.2389,
+          "visitHours": 1.5,
+          "entryFeeInr": 80,
+          "closedDay": "Monday",
+          "summary": "Interactive astronomy dome and science discovery center."
+        },
+        {
+          "id": "chn-n5",
+          "name": "DakshinaChitra Heritage Museum",
+          "category": "Museum",
+          "lat": 12.8235,
+          "lng": 80.2435,
+          "visitHours": 2.5,
+          "entryFeeInr": 175,
+          "closedDay": "Tuesday",
+          "summary": "Open-air living museum of traditional South Indian architecture along ECR."
+        },
+        {
+          "id": "chn-n6",
+          "name": "Thousand Lights Mosque",
+          "category": "Heritage",
+          "lat": 13.0581,
+          "lng": 80.2557,
+          "visitHours": 1.0,
+          "entryFeeInr": 0,
+          "closedDay": null,
+          "summary": "Multi-domed 19th-century historic mosque on Anna Salai."
+        }
+      ]
+    },
+    "bengaluru": {
+      "tripId": "mock-bengaluru-01",
+      "cityId": "bengaluru",
+      "cityName": "Bengaluru",
+      "state": "Karnataka",
+      "baseLocation": {
+        "label": "Bengaluru, Karnataka",
+        "lat": 12.9716,
+        "lng": 77.5946,
+        "isCustomPin": false
+      },
+      "request": {
+        "prompt": "royal palace heritage, modern art gallery, and shaded botanical gardens",
+        "startDate": "2026-12-16",
+        "tripDays": 2,
+        "dailyTimeCapHours": 9.0,
+        "totalTripBudgetInr": 1000,
+        "searchRadiusKm": 35
+      },
+      "summary": {
+        "totalDays": 2,
+        "totalStops": 8,
+        "totalDistanceKm": 11.1,
+        "totalEntryFeeInr": 500,
+        "totalTripBudgetInr": 1000,
+        "inferenceTimeMs": 34.2
+      },
+      "transparencyAlerts": [
+        {
+          "id": "alert-blr-1",
+          "type": "balanced_zoning",
+          "severity": "info",
+          "message": "Balanced 8 stops evenly across North-Central and South Bengaluru zones to prevent cross-city traffic backtracking."
+        }
+      ],
+      "days": [
+        {
+          "dayNumber": 1,
+          "date": "2026-12-16",
+          "weekday": "Wednesday",
+          "color": "#4F46E5",
+          "zoneLabel": "Central Heritage & Art District",
+          "stats": {
+            "stopCount": 4,
+            "totalDistanceKm": 5.7,
+            "visitHours": 6.5,
+            "travelMinutes": 13,
+            "totalTimeHours": 6.7,
+            "dailyTimeCapHours": 9.0,
+            "dayEntryFeeInr": 420
+          },
+          "stops": [
+            {
+              "id": "blr-1",
+              "name": "Bengaluru Palace",
+              "category": "Fort",
+              "lat": 12.9988,
+              "lng": 77.5921,
+              "visitHours": 2.0,
+              "entryFeeInr": 250,
+              "closedDay": null,
+              "summary": "Tudor-style royal palace with fortified towers and wood-carved interiors.",
+              "stopOrder": 1,
+              "nextLeg": {
+                "distanceKm": 1.4,
+                "travelMinutes": 3
+              }
+            },
+            {
+              "id": "blr-2",
+              "name": "National Gallery of Modern Art",
+              "category": "Museum",
+              "lat": 12.9896,
+              "lng": 77.588,
+              "visitHours": 1.5,
+              "entryFeeInr": 20,
+              "closedDay": "Monday",
+              "summary": "Heritage mansion set in lush gardens showcasing Indian contemporary art.",
+              "stopOrder": 2,
+              "nextLeg": {
+                "distanceKm": 3.1,
+                "travelMinutes": 7
+              }
+            },
+            {
+              "id": "blr-3",
+              "name": "Museum of Art & Photography (MAP)",
+              "category": "Museum",
+              "lat": 12.9719,
+              "lng": 77.5999,
+              "visitHours": 1.5,
+              "entryFeeInr": 150,
+              "closedDay": "Monday",
+              "summary": "Contemporary multi-floor gallery featuring textiles, photography, and folk art.",
+              "stopOrder": 3,
+              "nextLeg": {
+                "distanceKm": 1.2,
+                "travelMinutes": 3
+              }
+            },
+            {
+              "id": "blr-4",
+              "name": "Cubbon Park",
+              "category": "Park",
+              "lat": 12.9764,
+              "lng": 77.5929,
+              "visitHours": 1.5,
+              "entryFeeInr": 0,
+              "closedDay": null,
+              "summary": "300-acre shaded green lung lined with bamboo groves and heritage red buildings.",
+              "stopOrder": 4,
+              "nextLeg": null
+            }
+          ]
+        },
+        {
+          "dayNumber": 2,
+          "date": "2026-12-17",
+          "weekday": "Thursday",
+          "color": "#0D9488",
+          "zoneLabel": "Old City & Botanical South",
+          "stats": {
+            "stopCount": 4,
+            "totalDistanceKm": 5.4,
+            "visitHours": 5.5,
+            "travelMinutes": 14,
+            "totalTimeHours": 5.7,
+            "dailyTimeCapHours": 9.0,
+            "dayEntryFeeInr": 80
+          },
+          "stops": [
+            {
+              "id": "blr-5",
+              "name": "Tipu Sultan's Summer Palace",
+              "category": "Heritage",
+              "lat": 12.9593,
+              "lng": 77.5736,
+              "visitHours": 1.5,
+              "entryFeeInr": 25,
+              "closedDay": null,
+              "summary": "18th-century Indo-Islamic teakwood palace with painted floral arches.",
+              "stopOrder": 1,
+              "nextLeg": {
+                "distanceKm": 0.6,
+                "travelMinutes": 3
+              }
+            },
+            {
+              "id": "blr-6",
+              "name": "Bangalore Fort",
+              "category": "Fort",
+              "lat": 12.9629,
+              "lng": 77.5761,
+              "visitHours": 1.0,
+              "entryFeeInr": 25,
+              "closedDay": null,
+              "summary": "Historic stone Delhi Gate and ramparts dating back to 1537.",
+              "stopOrder": 2,
+              "nextLeg": {
+                "distanceKm": 2.1,
+                "travelMinutes": 5
+              }
+            },
+            {
+              "id": "blr-7",
+              "name": "Lalbagh Botanical Garden",
+              "category": "Park",
+              "lat": 12.9507,
+              "lng": 77.5848,
+              "visitHours": 2.0,
+              "entryFeeInr": 30,
+              "closedDay": null,
+              "summary": "240-acre botanical sanctuary featuring the iconic Glass House and Peninsular Gneiss rock.",
+              "stopOrder": 3,
+              "nextLeg": {
+                "distanceKm": 2.7,
+                "travelMinutes": 6
+              }
+            },
+            {
+              "id": "blr-8",
+              "name": "Bull Temple (Dodda Basavana Gudi)",
+              "category": "Temple",
+              "lat": 12.9419,
+              "lng": 77.5681,
+              "visitHours": 1.0,
+              "entryFeeInr": 0,
+              "closedDay": null,
+              "summary": "16th-century temple housing a massive monolithic granite Nandi sculpture.",
+              "stopOrder": 4,
+              "nextLeg": null
+            }
+          ]
+        }
+      ],
+      "nearbyCandidates": [
+        {
+          "id": "blr-n1",
+          "name": "Visvesvaraya Industrial & Tech Museum",
+          "category": "Museum",
+          "lat": 12.9752,
+          "lng": 77.5963,
+          "visitHours": 2.0,
+          "entryFeeInr": 95,
+          "closedDay": null,
+          "summary": "Hands-on engineering, aviation, and interactive science museum."
+        },
+        {
+          "id": "blr-n2",
+          "name": "Government Museum Bengaluru",
+          "category": "Museum",
+          "lat": 12.9746,
+          "lng": 77.5955,
+          "visitHours": 1.5,
+          "entryFeeInr": 20,
+          "closedDay": "Monday",
+          "summary": "One of India's oldest archaeological museums with Hoysala carvings."
+        },
+        {
+          "id": "blr-n3",
+          "name": "Ulsoor Lake Promenade",
+          "category": "Waterfront",
+          "lat": 12.9817,
+          "lng": 77.6199,
+          "visitHours": 1.5,
+          "entryFeeInr": 0,
+          "closedDay": null,
+          "summary": "Scenic urban lake dotted with small wooded islands."
+        },
+        {
+          "id": "blr-n4",
+          "name": "ISKCON Sri Radha Krishna Temple",
+          "category": "Temple",
+          "lat": 13.0098,
+          "lng": 77.5511,
+          "visitHours": 1.5,
+          "entryFeeInr": 0,
+          "closedDay": null,
+          "summary": "Hilltop spiritual complex blending modern architecture with traditional stonework."
+        },
+        {
+          "id": "blr-n5",
+          "name": "Bannerghatta Biological Park",
+          "category": "Park",
+          "lat": 12.8009,
+          "lng": 77.5774,
+          "visitHours": 3.0,
+          "entryFeeInr": 450,
+          "closedDay": "Tuesday",
+          "summary": "Forest zoo and butterfly conservatory on the southern edge of Bengaluru."
+        }
+      ]
+    },
+    "kochi": {
+      "tripId": "mock-kochi-01",
+      "cityId": "kochi",
+      "cityName": "Kochi",
+      "state": "Kerala",
+      "baseLocation": {
+        "label": "Kochi, Kerala",
+        "lat": 9.9658,
+        "lng": 76.2421,
+        "isCustomPin": false
+      },
+      "request": {
+        "prompt": "colonial fort walk, backwater sunset, spice heritage, and art museums",
+        "startDate": "2026-12-18",
+        "tripDays": 2,
+        "dailyTimeCapHours": 8.0,
+        "totalTripBudgetInr": 800,
+        "searchRadiusKm": 35
+      },
+      "summary": {
+        "totalDays": 2,
+        "totalStops": 8,
+        "totalDistanceKm": 15.0,
+        "totalEntryFeeInr": 275,
+        "totalTripBudgetInr": 800,
+        "inferenceTimeMs": 34.2
+      },
+      "transparencyAlerts": [
+        {
+          "id": "alert-cok-1",
+          "type": "closure_shift",
+          "severity": "info",
+          "message": "Mattancherry Palace and Paradesi Synagogue close on Fridays/Saturdays; heritage zone was scheduled cleanly on Day 2 (Saturday) with open museums prioritized."
+        }
+      ],
+      "days": [
+        {
+          "dayNumber": 1,
+          "date": "2026-12-18",
+          "weekday": "Friday",
+          "color": "#4F46E5",
+          "zoneLabel": "Fort Kochi Waterfront",
+          "stats": {
+            "stopCount": 4,
+            "totalDistanceKm": 0.9,
+            "visitHours": 4.5,
+            "travelMinutes": 9,
+            "totalTimeHours": 4.7,
+            "dailyTimeCapHours": 8.0,
+            "dayEntryFeeInr": 50
+          },
+          "stops": [
+            {
+              "id": "cok-1",
+              "name": "Chinese Fishing Nets Promenade",
+              "category": "Waterfront",
+              "lat": 9.9685,
+              "lng": 76.2428,
+              "visitHours": 1.0,
+              "entryFeeInr": 0,
+              "closedDay": null,
+              "summary": "Iconic cantilevered teakwood fishing nets lining the Fort Kochi harbor mouth.",
+              "stopOrder": 1,
+              "nextLeg": {
+                "distanceKm": 0.4,
+                "travelMinutes": 3
+              }
+            },
+            {
+              "id": "cok-2",
+              "name": "St. Francis CSI Church",
+              "category": "Heritage",
+              "lat": 9.966,
+              "lng": 76.2414,
+              "visitHours": 1.0,
+              "entryFeeInr": 0,
+              "closedDay": null,
+              "summary": "Oldest European church in India (1503), original burial site of Vasco da Gama.",
+              "stopOrder": 2,
+              "nextLeg": {
+                "distanceKm": 0.2,
+                "travelMinutes": 3
+              }
+            },
+            {
+              "id": "cok-3",
+              "name": "Santa Cruz Cathedral Basilica",
+              "category": "Heritage",
+              "lat": 9.9648,
+              "lng": 76.2425,
+              "visitHours": 1.0,
+              "entryFeeInr": 0,
+              "closedDay": null,
+              "summary": "Pastel Gothic cathedral with richly frescoed vaulted ceilings.",
+              "stopOrder": 3,
+              "nextLeg": {
+                "distanceKm": 0.3,
+                "travelMinutes": 3
+              }
+            },
+            {
+              "id": "cok-4",
+              "name": "Indo-Portuguese Museum",
+              "category": "Museum",
+              "lat": 9.9628,
+              "lng": 76.2413,
+              "visitHours": 1.5,
+              "entryFeeInr": 50,
+              "closedDay": "Monday",
+              "summary": "Compact museum preserving ecclesiastical art and coastal colonial history.",
+              "stopOrder": 4,
+              "nextLeg": null
+            }
+          ]
+        },
+        {
+          "dayNumber": 2,
+          "date": "2026-12-19",
+          "weekday": "Saturday",
+          "color": "#0D9488",
+          "zoneLabel": "Mattancherry & Ernakulam Bay",
+          "stats": {
+            "stopCount": 4,
+            "totalDistanceKm": 14.1,
+            "visitHours": 6.5,
+            "travelMinutes": 37,
+            "totalTimeHours": 7.1,
+            "dailyTimeCapHours": 8.0,
+            "dayEntryFeeInr": 225
+          },
+          "stops": [
+            {
+              "id": "cok-5",
+              "name": "Mattancherry Dutch Palace",
+              "category": "Museum",
+              "lat": 9.9583,
+              "lng": 76.2594,
+              "visitHours": 1.5,
+              "entryFeeInr": 25,
+              "closedDay": "Friday",
+              "summary": "16th-century Kerala-style palace renowned for vivid Ramayana murals.",
+              "stopOrder": 1,
+              "nextLeg": {
+                "distanceKm": 0.1,
+                "travelMinutes": 3
+              }
+            },
+            {
+              "id": "cok-6",
+              "name": "Jew Town & Heritage Street",
+              "category": "Heritage",
+              "lat": 9.9574,
+              "lng": 76.2598,
+              "visitHours": 1.5,
+              "entryFeeInr": 0,
+              "closedDay": null,
+              "summary": "Atmospheric spice-trading lane filled with antique warehouses and courtyards.",
+              "stopOrder": 2,
+              "nextLeg": {
+                "distanceKm": 6.6,
+                "travelMinutes": 16
+              }
+            },
+            {
+              "id": "cok-7",
+              "name": "Kerala Folklore Museum",
+              "category": "Museum",
+              "lat": 9.9325,
+              "lng": 76.2989,
+              "visitHours": 2.0,
+              "entryFeeInr": 200,
+              "closedDay": null,
+              "summary": "Three-story architectural museum dedicated to Malabar, Travancore, and Cochin art.",
+              "stopOrder": 3,
+              "nextLeg": {
+                "distanceKm": 7.4,
+                "travelMinutes": 18
+              }
+            },
+            {
+              "id": "cok-8",
+              "name": "Marine Drive Backwater Walk",
+              "category": "Waterfront",
+              "lat": 9.9781,
+              "lng": 76.2756,
+              "visitHours": 1.5,
+              "entryFeeInr": 0,
+              "closedDay": null,
+              "summary": "Pedestrian promenade overlooking Vembanad Lake and passing ferries.",
+              "stopOrder": 4,
+              "nextLeg": null
+            }
+          ]
+        }
+      ],
+      "nearbyCandidates": [
+        {
+          "id": "cok-n1",
+          "name": "Hill Palace Museum Tripunithura",
+          "category": "Museum",
+          "lat": 9.9527,
+          "lng": 76.3637,
+          "visitHours": 2.0,
+          "entryFeeInr": 60,
+          "closedDay": "Monday",
+          "summary": "Largest archaeological museum in Kerala across 54 acres of terraced gardens."
+        },
+        {
+          "id": "cok-n2",
+          "name": "Subhash Bose Park",
+          "category": "Park",
+          "lat": 9.9721,
+          "lng": 76.2797,
+          "visitHours": 1.0,
+          "entryFeeInr": 0,
+          "closedDay": null,
+          "summary": "Shaded waterfront lawn facing the Ernakulam shipping channel."
+        },
+        {
+          "id": "cok-n3",
+          "name": "Cherai Beach",
+          "category": "Waterfront",
+          "lat": 10.1416,
+          "lng": 76.1783,
+          "visitHours": 2.0,
+          "entryFeeInr": 0,
+          "closedDay": null,
+          "summary": "Calm 10 km golden sand strip separating backwaters from the Arabian Sea."
+        },
+        {
+          "id": "cok-n4",
+          "name": "Mangalavanam Bird Sanctuary",
+          "category": "Park",
+          "lat": 9.9888,
+          "lng": 76.2728,
+          "visitHours": 1.5,
+          "entryFeeInr": 0,
+          "closedDay": null,
+          "summary": "Compact mangrove forest sanctuary in central Ernakulam."
+        }
+      ]
+    },
+    "jaipur": {
+      "tripId": "mock-jaipur-01",
+      "cityId": "jaipur",
+      "cityName": "Jaipur",
+      "state": "Rajasthan",
+      "baseLocation": {
+        "label": "Jaipur, Rajasthan",
+        "lat": 26.9239,
+        "lng": 75.8267,
+        "isCustomPin": false
+      },
+      "request": {
+        "prompt": "hilltop royal forts, sandstone palaces, astronomy heritage, and sunset views",
+        "startDate": "2026-12-16",
+        "tripDays": 2,
+        "dailyTimeCapHours": 9.5,
+        "totalTripBudgetInr": 1200,
+        "searchRadiusKm": 35
+      },
+      "summary": {
+        "totalDays": 2,
+        "totalStops": 8,
+        "totalDistanceKm": 8.8,
+        "totalEntryFeeInr": 630,
+        "totalTripBudgetInr": 1200,
+        "inferenceTimeMs": 34.2
+      },
+      "transparencyAlerts": [
+        {
+          "id": "alert-jai-1",
+          "type": "budget_note",
+          "severity": "info",
+          "message": "Domestic Indian entry rates applied for all ASI & Rajasthan Tourism monuments (total INR 630 of INR 1,200 budget)."
+        }
+      ],
+      "days": [
+        {
+          "dayNumber": 1,
+          "date": "2026-12-16",
+          "weekday": "Wednesday",
+          "color": "#4F46E5",
+          "zoneLabel": "Walled Pink City Core",
+          "stats": {
+            "stopCount": 4,
+            "totalDistanceKm": 2.6,
+            "visitHours": 6.5,
+            "travelMinutes": 11,
+            "totalTimeHours": 6.7,
+            "dailyTimeCapHours": 9.5,
+            "dayEntryFeeInr": 450
+          },
+          "stops": [
+            {
+              "id": "jai-1",
+              "name": "Hawa Mahal",
+              "category": "Heritage",
+              "lat": 26.9239,
+              "lng": 75.8267,
+              "visitHours": 1.5,
+              "entryFeeInr": 50,
+              "closedDay": null,
+              "summary": "Iconic five-story pink sandstone facade with 953 latticed jharokha windows.",
+              "stopOrder": 1,
+              "nextLeg": {
+                "distanceKm": 0.3,
+                "travelMinutes": 3
+              }
+            },
+            {
+              "id": "jai-2",
+              "name": "Jantar Mantar Observatory",
+              "category": "Monument",
+              "lat": 26.9248,
+              "lng": 75.8246,
+              "visitHours": 1.5,
+              "entryFeeInr": 50,
+              "closedDay": null,
+              "summary": "UNESCO World Heritage collection of 19 monumental stone astronomical instruments.",
+              "stopOrder": 2,
+              "nextLeg": {
+                "distanceKm": 0.2,
+                "travelMinutes": 3
+              }
+            },
+            {
+              "id": "jai-3",
+              "name": "City Palace Jaipur",
+              "category": "Heritage",
+              "lat": 26.9258,
+              "lng": 75.8237,
+              "visitHours": 2.0,
+              "entryFeeInr": 300,
+              "closedDay": null,
+              "summary": "Courtyard palace complex blending Rajput and Mughal architecture and royal galleries.",
+              "stopOrder": 3,
+              "nextLeg": {
+                "distanceKm": 2.1,
+                "travelMinutes": 5
+              }
+            },
+            {
+              "id": "jai-4",
+              "name": "Albert Hall Museum",
+              "category": "Museum",
+              "lat": 26.9116,
+              "lng": 75.8195,
+              "visitHours": 1.5,
+              "entryFeeInr": 50,
+              "closedDay": null,
+              "summary": "Indo-Saracenic state museum inside Ram Niwas Garden housing miniature paintings and armor.",
+              "stopOrder": 4,
+              "nextLeg": null
+            }
+          ]
+        },
+        {
+          "dayNumber": 2,
+          "date": "2026-12-17",
+          "weekday": "Thursday",
+          "color": "#0D9488",
+          "zoneLabel": "Aravalli Ridge Forts",
+          "stats": {
+            "stopCount": 4,
+            "totalDistanceKm": 6.2,
+            "visitHours": 6.0,
+            "travelMinutes": 17,
+            "totalTimeHours": 6.3,
+            "dailyTimeCapHours": 9.5,
+            "dayEntryFeeInr": 180
+          },
+          "stops": [
+            {
+              "id": "jai-5",
+              "name": "Amber Fort (Amer Palace)",
+              "category": "Fort",
+              "lat": 26.9855,
+              "lng": 75.8513,
+              "visitHours": 2.5,
+              "entryFeeInr": 100,
+              "closedDay": null,
+              "summary": "Hilltop sandstone-and-marble citadel famous for Sheesh Mahal mirror hall.",
+              "stopOrder": 1,
+              "nextLeg": {
+                "distanceKm": 0.6,
+                "travelMinutes": 3
+              }
+            },
+            {
+              "id": "jai-6",
+              "name": "Panna Meena ka Kund",
+              "category": "Heritage",
+              "lat": 26.9896,
+              "lng": 75.8511,
+              "visitHours": 1.0,
+              "entryFeeInr": 0,
+              "closedDay": null,
+              "summary": "16th-century symmetrical octagonal stepwell nestled below Amer Fort.",
+              "stopOrder": 2,
+              "nextLeg": {
+                "distanceKm": 1.0,
+                "travelMinutes": 3
+              }
+            },
+            {
+              "id": "jai-7",
+              "name": "Jaigarh Fort",
+              "category": "Fort",
+              "lat": 26.9851,
+              "lng": 75.8456,
+              "visitHours": 1.5,
+              "entryFeeInr": 80,
+              "closedDay": null,
+              "summary": "Fortified ridge bastion overlooking Amer with panoramic Aravalli views.",
+              "stopOrder": 3,
+              "nextLeg": {
+                "distanceKm": 4.6,
+                "travelMinutes": 11
+              }
+            },
+            {
+              "id": "jai-8",
+              "name": "Jal Mahal Viewpoint",
+              "category": "Waterfront",
+              "lat": 26.9535,
+              "lng": 75.8462,
+              "visitHours": 1.0,
+              "entryFeeInr": 0,
+              "closedDay": null,
+              "summary": "Lakeside promenade facing the red-sandstone Water Palace in Man Sagar Lake.",
+              "stopOrder": 4,
+              "nextLeg": null
+            }
+          ]
+        }
+      ],
+      "nearbyCandidates": [
+        {
+          "id": "jai-n1",
+          "name": "Nahargarh Fort",
+          "category": "Fort",
+          "lat": 26.9373,
+          "lng": 75.8155,
+          "visitHours": 1.5,
+          "entryFeeInr": 50,
+          "closedDay": null,
+          "summary": "Cliff-edge fortress renowned for sweeping sunset views over Jaipur."
+        },
+        {
+          "id": "jai-n2",
+          "name": "Galtaji Temple",
+          "category": "Temple",
+          "lat": 26.9167,
+          "lng": 75.8565,
+          "visitHours": 1.5,
+          "entryFeeInr": 0,
+          "closedDay": null,
+          "summary": "Ancient hillside pilgrimage complex built around natural spring kunds."
+        },
+        {
+          "id": "jai-n3",
+          "name": "Central Park Jaipur",
+          "category": "Park",
+          "lat": 26.9044,
+          "lng": 75.8075,
+          "visitHours": 1.5,
+          "entryFeeInr": 0,
+          "closedDay": null,
+          "summary": "Expansive green jogging park and stone garden in central Jaipur."
+        },
+        {
+          "id": "jai-n4",
+          "name": "Birla Mandir Jaipur",
+          "category": "Temple",
+          "lat": 26.8922,
+          "lng": 75.8154,
+          "visitHours": 1.0,
+          "entryFeeInr": 0,
+          "closedDay": null,
+          "summary": "Carved white marble temple situated below Moti Dungri hill."
+        }
+      ]
+    },
+    "delhi": {
+      "tripId": "mock-delhi-01",
+      "cityId": "delhi",
+      "cityName": "New Delhi",
+      "state": "Delhi",
+      "baseLocation": {
+        "label": "New Delhi, Delhi",
+        "lat": 28.6139,
+        "lng": 77.209,
+        "isCustomPin": false
+      },
+      "request": {
+        "prompt": "mughal monuments, historic red sandstone fort, national museum, and serene gardens",
+        "startDate": "2026-12-16",
+        "tripDays": 2,
+        "dailyTimeCapHours": 9.0,
+        "totalTripBudgetInr": 800,
+        "searchRadiusKm": 35
+      },
+      "summary": {
+        "totalDays": 2,
+        "totalStops": 8,
+        "totalDistanceKm": 23.3,
+        "totalEntryFeeInr": 200,
+        "totalTripBudgetInr": 800,
+        "inferenceTimeMs": 34.2
+      },
+      "transparencyAlerts": [
+        {
+          "id": "alert-del-1",
+          "type": "closure_shift",
+          "severity": "info",
+          "message": "Red Fort and National Museum close on Mondays; both are open on your Wed–Thu dates with zero conflicts."
+        }
+      ],
+      "days": [
+        {
+          "dayNumber": 1,
+          "date": "2026-12-16",
+          "weekday": "Wednesday",
+          "color": "#4F46E5",
+          "zoneLabel": "Old Delhi & Central Vista",
+          "stats": {
+            "stopCount": 4,
+            "totalDistanceKm": 8.4,
+            "visitHours": 6.0,
+            "travelMinutes": 20,
+            "totalTimeHours": 6.3,
+            "dailyTimeCapHours": 9.0,
+            "dayEntryFeeInr": 70
+          },
+          "stops": [
+            {
+              "id": "del-1",
+              "name": "Red Fort (Lal Qila)",
+              "category": "Fort",
+              "lat": 28.6562,
+              "lng": 77.241,
+              "visitHours": 2.0,
+              "entryFeeInr": 50,
+              "closedDay": "Monday",
+              "summary": "UNESCO World Heritage Mughal sandstone fortress and ceremonial pavilions.",
+              "stopOrder": 1,
+              "nextLeg": {
+                "distanceKm": 1.2,
+                "travelMinutes": 3
+              }
+            },
+            {
+              "id": "del-2",
+              "name": "Jama Masjid",
+              "category": "Heritage",
+              "lat": 28.6507,
+              "lng": 77.2334,
+              "visitHours": 1.0,
+              "entryFeeInr": 0,
+              "closedDay": null,
+              "summary": "17th-century red-sandstone and marble courtyard mosque built by Shah Jahan.",
+              "stopOrder": 2,
+              "nextLeg": {
+                "distanceKm": 5.9,
+                "travelMinutes": 14
+              }
+            },
+            {
+              "id": "del-3",
+              "name": "National Museum New Delhi",
+              "category": "Museum",
+              "lat": 28.6118,
+              "lng": 77.2193,
+              "visitHours": 2.0,
+              "entryFeeInr": 20,
+              "closedDay": "Monday",
+              "summary": "Premier national collection spanning 5,000 years of Indian archaeology and art.",
+              "stopOrder": 3,
+              "nextLeg": {
+                "distanceKm": 1.3,
+                "travelMinutes": 3
+              }
+            },
+            {
+              "id": "del-4",
+              "name": "India Gate & Kartavya Path",
+              "category": "Monument",
+              "lat": 28.6129,
+              "lng": 77.2295,
+              "visitHours": 1.0,
+              "entryFeeInr": 0,
+              "closedDay": null,
+              "summary": "Monumental war memorial arch framed by landscaped reflection pools.",
+              "stopOrder": 4,
+              "nextLeg": null
+            }
+          ]
+        },
+        {
+          "dayNumber": 2,
+          "date": "2026-12-17",
+          "weekday": "Thursday",
+          "color": "#0D9488",
+          "zoneLabel": "South Delhi Tombs & Gardens",
+          "stats": {
+            "stopCount": 4,
+            "totalDistanceKm": 14.9,
+            "visitHours": 7.0,
+            "travelMinutes": 37,
+            "totalTimeHours": 7.6,
+            "dailyTimeCapHours": 9.0,
+            "dayEntryFeeInr": 130
+          },
+          "stops": [
+            {
+              "id": "del-5",
+              "name": "Humayun's Tomb",
+              "category": "Monument",
+              "lat": 28.5933,
+              "lng": 77.2507,
+              "visitHours": 2.0,
+              "entryFeeInr": 40,
+              "closedDay": null,
+              "summary": "UNESCO Charbagh garden-tomb pioneering Mughal marble-and-sandstone architecture.",
+              "stopOrder": 1,
+              "nextLeg": {
+                "distanceKm": 0.8,
+                "travelMinutes": 3
+              }
+            },
+            {
+              "id": "del-6",
+              "name": "Sunder Nursery Heritage Park",
+              "category": "Park",
+              "lat": 28.5955,
+              "lng": 77.2452,
+              "visitHours": 1.5,
+              "entryFeeInr": 50,
+              "closedDay": null,
+              "summary": "90-acre restored arboretum dotted with 16th-century garden pavilions.",
+              "stopOrder": 2,
+              "nextLeg": {
+                "distanceKm": 3.3,
+                "travelMinutes": 8
+              }
+            },
+            {
+              "id": "del-7",
+              "name": "Lodhi Garden",
+              "category": "Park",
+              "lat": 28.5931,
+              "lng": 77.2197,
+              "visitHours": 1.5,
+              "entryFeeInr": 0,
+              "closedDay": null,
+              "summary": "Tranquil heritage park surrounding 15th-century Sayyid and Lodi architectural domes.",
+              "stopOrder": 3,
+              "nextLeg": {
+                "distanceKm": 10.8,
+                "travelMinutes": 26
+              }
+            },
+            {
+              "id": "del-8",
+              "name": "Qutub Minar Complex",
+              "category": "Monument",
+              "lat": 28.5244,
+              "lng": 77.1855,
+              "visitHours": 2.0,
+              "entryFeeInr": 40,
+              "closedDay": null,
+              "summary": "73-meter fluted sandstone victory tower and ancient Iron Pillar.",
+              "stopOrder": 4,
+              "nextLeg": null
+            }
+          ]
+        }
+      ],
+      "nearbyCandidates": [
+        {
+          "id": "del-n1",
+          "name": "Safdarjung Tomb",
+          "category": "Monument",
+          "lat": 28.5893,
+          "lng": 77.2106,
+          "visitHours": 1.0,
+          "entryFeeInr": 30,
+          "closedDay": null,
+          "summary": "Late-Mughal marble dome set inside a quiet four-quadrant garden."
+        },
+        {
+          "id": "del-n2",
+          "name": "National Crafts Museum",
+          "category": "Museum",
+          "lat": 28.6134,
+          "lng": 77.2423,
+          "visitHours": 1.5,
+          "entryFeeInr": 20,
+          "closedDay": "Monday",
+          "summary": "Village-courtyard complex celebrating regional Indian textiles and woodwork."
+        },
+        {
+          "id": "del-n3",
+          "name": "Lotus Temple",
+          "category": "Temple",
+          "lat": 28.5535,
+          "lng": 77.2588,
+          "visitHours": 1.0,
+          "entryFeeInr": 0,
+          "closedDay": "Monday",
+          "summary": "Marble petal-shaped Baháʼí House of Worship set amidst reflecting pools."
+        },
+        {
+          "id": "del-n4",
+          "name": "Agrasen ki Baoli",
+          "category": "Heritage",
+          "lat": 28.6261,
+          "lng": 77.225,
+          "visitHours": 1.0,
+          "entryFeeInr": 0,
+          "closedDay": null,
+          "summary": "Historic 108-step stone stepwell tucked near Connaught Place."
+        },
+        {
+          "id": "del-n5",
+          "name": "Hauz Khas Fort & Lake",
+          "category": "Fort",
+          "lat": 28.5535,
+          "lng": 77.192,
+          "visitHours": 1.5,
+          "entryFeeInr": 25,
+          "closedDay": null,
+          "summary": "14th-century madrasa ruins and shaded deer park overlooking a reservoir."
+        }
+      ]
+    }
+  },
+  "savedTrips": [
+    {
+      "savedTripId": "saved-101",
+      "cityId": "chennai",
+      "cityName": "Chennai",
+      "title": "Heritage Temples & Coastal Walk",
+      "dateRange": "Wed, 16 Dec – Thu, 17 Dec 2026",
+      "tripDays": 2,
+      "promptSnippet": "ancient temples, colonial heritage museum, and quiet coastal sunset",
+      "totalStops": 9,
+      "totalDistanceKm": 13.8,
+      "totalEntryFeeInr": 170,
+      "totalTripBudgetInr": 1000,
+      "createdAt": "2026-12-14T09:15:00Z"
+    },
+    {
+      "savedTripId": "saved-102",
+      "cityId": "bengaluru",
+      "cityName": "Bengaluru",
+      "title": "Royal Palaces, Art & Botanical Parks",
+      "dateRange": "Wed, 16 Dec – Thu, 17 Dec 2026",
+      "tripDays": 2,
+      "promptSnippet": "royal palace heritage, modern art gallery, and shaded botanical gardens",
+      "totalStops": 8,
+      "totalDistanceKm": 11.1,
+      "totalEntryFeeInr": 500,
+      "totalTripBudgetInr": 1000,
+      "createdAt": "2026-12-13T18:30:00Z"
+    },
+    {
+      "savedTripId": "saved-103",
+      "cityId": "jaipur",
+      "cityName": "Jaipur",
+      "title": "Pink City Palaces & Aravalli Forts",
+      "dateRange": "Wed, 16 Dec – Thu, 17 Dec 2026",
+      "tripDays": 2,
+      "promptSnippet": "hilltop royal forts, sandstone palaces, astronomy heritage, and sunset views",
+      "totalStops": 8,
+      "totalDistanceKm": 8.8,
+      "totalEntryFeeInr": 630,
+      "totalTripBudgetInr": 1200,
+      "createdAt": "2026-12-12T14:20:00Z"
+    }
+  ]
+}
